@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VR Rosas – Joyería Premium</title>
+    <link rel="stylesheet" href="/estilos.css">
+</head>
+<body>
+
+    <div class="hero">
+        <h1>VR Rosas Joyería</h1>
+        <p>Elegancia, lujo y distinción en cada detalle.</p>
+    </div>
+
+    <!-- CATÁLOGO -->
+    <section class="catalogo reveal">
+        <h2>Colección Exclusiva</h2>
+
+        <div class="grid">
+
+            <div class="joya reveal">
+                <img src="imagenes/imagen15 1.jpg" alt="">
+                <h3>Collar de Diamantes</h3>
+            </div>
+
+            <div class="joya reveal">
+                <img src="imagenes/imagen15 2.jpg" alt="">
+                <h3>Anillo de Oro Rosa</h3>
+            </div>
+
+            <div class="joya reveal">
+                <img src="imagenes/imagen15 3.jpg" alt="">
+                <h3>Pulsera Brillante</h3>
+            </div>
+
+            <div class="joya reveal">
+                <img src="imagenes/imagen15 4.jpg" alt="">
+                <h3>Aretes de Lujo</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FUNDADORES -->
+    <section class="fundadores reveal">
+        <h2>Fundadores de VR Rosas</h2>
+
+        <div class="fundadores-grid">
+
+            <div class="fundador reveal">
+                <img src="imagenes/cristo.jpg" alt="">
+                <h3>Cristofer J.</h3>
+            </div>
+
+            <div class="fundador reveal">
+                <img src="imagenes/marga.jpg" alt="">
+                <h3>Margarita S.</h3>
+            </div>
+
+            <div class="fundador reveal">
+                <img src="imagenes/juan.jpg" alt="">
+                <h3>Juan H.</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2025 VR Rosas – Joyería de Lujo. Todos los derechos reservados.
+    </footer>
+
+    <script>
+        // ===SCROLL===
+        const elementos = document.querySelectorAll(".reveal");
+
+        function mostrarScroll() {
+            elementos.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight - 70) {
+                    el.classList.add("visible");
+                }
+            });
+        }
+
+        window.addEventListener("scroll", mostrarScroll);
+        mostrarScroll();
+    </script>
+
+</body>
+</html>
